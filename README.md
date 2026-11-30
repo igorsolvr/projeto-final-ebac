@@ -661,8 +661,6 @@ As principais decisões tomadas durante o projeto foram:
 
 ## 13. Dashboard no Looker Studio
 
-https://datastudio.google.com/reporting/a9a2513c-2821-44fb-a2ce-85086cc97849
-
 ### Indicadores principais
 
 - total de pedidos;
@@ -673,7 +671,7 @@ https://datastudio.google.com/reporting/a9a2513c-2821-44fb-a2ce-85086cc97849
 
 ### Acesso ao dashboard
 
-> Adicionar aqui o link público ou compartilhável do Looker Studio.
+> [Adicionar aqui o link público ou compartilhável do Looker Studio.](https://datastudio.google.com/reporting/a9a2513c-2821-44fb-a2ce-85086cc97849)
 
 ```text
 LINK_DO_DASHBOARD
