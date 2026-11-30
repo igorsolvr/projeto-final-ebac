@@ -562,9 +562,19 @@ pedidos["pedido_atrasado"] = (
 
 Os gráficos a seguir foram gerados no notebook de análise exploratória. Além de apresentar os resultados, esta seção registra como cada visual se relaciona com o problema de negócio e quais cuidados devem ser considerados na interpretação.
 
+#### Quantidade de pedidos por status
+
+![Quantidade de pedidos por status](imagens_python/01_total_pedidos_status.png)
+
+> Dos **99.441 pedidos** da base, **96.478 (97,0%)** foram registrados como entregues. Entre os demais status, os mais frequentes foram **enviado (1.107 pedidos)**, **cancelado (625)** e **indisponível (609)**.
+
+Juntos, cancelamentos e indisponibilidades representam **1,24% dos pedidos**. Esse percentual resume o período inteiro, mas não mostra se as ocorrências se concentraram em determinados meses. É isso que o próximo gráfico investiga.
+
+Os status refletem a situação registrada na base. Um pedido marcado como enviado não indica, por si só, falha na entrega, assim como o status indisponível não comprova falta de estoque.
+
 #### Cancelamentos e indisponibilidades por mês
 
-![Cancelamentos e indisponibilidades por mês](imagens_python/01_cancelamentos_indisponibilidades.png)
+![Cancelamentos e indisponibilidades por mês](imagens_python/02_cancelamentos_indisponibilidades.png)
 
 > As ocorrências variam ao longo do período, com destaque para **84 pedidos indisponíveis em novembro de 2017**. Os cancelamentos atingem níveis mais altos em **fevereiro de 2018, com 73 pedidos**, e em **agosto de 2018, com 84 pedidos**.
 
@@ -574,7 +584,7 @@ Picos de indisponibilidade e cancelamento merecem investigação conjunta com de
 
 #### Evolução mensal dos itens vendidos
 
-![Evolução mensal dos itens vendidos](imagens_python/02_evolucao_mensal_itens.png)
+![Evolução mensal dos itens vendidos](imagens_python/03_evolucao_mensal_itens.png)
 
 > A quantidade de itens vendidos cresce ao longo de 2017, saindo de **913 itens em janeiro** e alcançando o pico de **8.475 itens em novembro**. Em 2018, o volume permanece em um patamar elevado, entre aproximadamente 7 mil e 8 mil itens por mês no período analisado.
 
@@ -584,7 +594,7 @@ O crescimento das vendas não informa, sozinho, a causa da variação. Promoçõ
 
 #### Categorias com maior quantidade vendida
 
-![Categorias com maior quantidade vendida](imagens_python/03_categorias_mais_vendidas.png)
+![Categorias com maior quantidade vendida](04_categorias_mais_vendidas.png)
 
 > **Cama, Mesa e Banho** lidera o ranking, com **10.945 itens**, seguida por **Beleza e Saúde**, com **9.422**, e **Esporte e Lazer**, com **8.414**. As dez categorias exibidas concentram aproximadamente **64% dos itens entregues** no período.
 
@@ -594,7 +604,7 @@ Produtos da mesma categoria podem apresentar comportamentos muito diferentes. A 
 
 #### Produtos com maior quantidade vendida
 
-![Produtos com maior quantidade vendida](imagens_python/04_produtos_mais_vendidos.png)
+![Produtos com maior quantidade vendida](imagens_python/05_produtos_mais_vendidos.png)
 
 > O produto mais vendido registra **520 itens**, seguido por produtos com **484** e **477 itens**. Mesmo assim, os dez primeiros produtos representam apenas cerca de **3,5% dos itens entregues**, mostrando que as vendas estão distribuídas por muitos códigos.
 
@@ -604,7 +614,7 @@ Os identificadores são anonimizados e não permitem reconhecer os nomes comerci
 
 #### Distribuição do giro dos produtos
 
-![Distribuição do giro dos produtos](imagens_python/05_distribuicao_giro_produtos.png)
+![Distribuição do giro dos produtos](imagens_python/06_distribuicao_giro_produtos.png)
 
 > Dos **32.081 produtos vendidos**, **17.639** aparecem com apenas um item e **5.639** com dois itens. Assim, **23.278 produtos**, ou **72,56% do total**, venderam no máximo duas unidades no período analisado.
 
@@ -614,7 +624,7 @@ Baixo volume vendido não comprova excesso de estoque. Para essa conclusão seri
 
 #### Nota média por cumprimento do prazo de entrega
 
-![Nota média por cumprimento do prazo de entrega](imagens_python/06_nota_media_prazo_entrega.png)
+![Nota média por cumprimento do prazo de entrega](imagens_python/07_nota_media_prazo_entrega.png)
 
 > Os **88.168 pedidos entregues no prazo** apresentam nota média de **4,29**, enquanto os **7.662 pedidos atrasados** registram média de **2,57**. A diferença é de **1,72 ponto**.
 
