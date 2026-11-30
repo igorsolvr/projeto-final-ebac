@@ -594,7 +594,7 @@ O crescimento das vendas não informa, sozinho, a causa da variação. Promoçõ
 
 #### Categorias com maior quantidade vendida
 
-![Categorias com maior quantidade vendida](04_categorias_mais_vendidas.png)
+![Categorias com maior quantidade vendida](imagens_python/04_categorias_mais_vendidas.png)
 
 > **Cama, Mesa e Banho** lidera o ranking, com **10.945 itens**, seguida por **Beleza e Saúde**, com **9.422**, e **Esporte e Lazer**, com **8.414**. As dez categorias exibidas concentram aproximadamente **64% dos itens entregues** no período.
 
