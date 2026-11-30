@@ -671,11 +671,7 @@ As principais decisões tomadas durante o projeto foram:
 
 ### Acesso ao dashboard
 
-> [Adicionar aqui o link público ou compartilhável do Looker Studio.](https://datastudio.google.com/reporting/a9a2513c-2821-44fb-a2ce-85086cc97849)
-
-```text
-LINK_DO_DASHBOARD
-```
+> [Link Dashboard](https://datastudio.google.com/reporting/a9a2513c-2821-44fb-a2ce-85086cc97849)
 
 ## 14. Principais destaques do projeto
 
