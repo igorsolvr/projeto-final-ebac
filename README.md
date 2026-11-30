@@ -131,12 +131,13 @@ projeto-final-ebac/
 ├── README.md
 ├── .gitignore
 ├── imagens_python/
-│   ├── 01_cancelamentos_indisponibilidades.png
-│   ├── 02_evolucao_mensal_itens.png
-│   ├── 03_categorias_mais_vendidas.png
-│   ├── 04_produtos_mais_vendidos.png
-│   ├── 05_distribuicao_giro_produtos.png
-│   └── 06_nota_media_prazo_entrega.png
+│   ├── 01_total_pedidos_status.png
+│   ├── 02_cancelamentos_indisponibilidades.png
+│   ├── 03_evolucao_mensal_itens.png
+│   ├── 04_categorias_mais_vendidas.png
+│   ├── 05_produtos_mais_vendidos.png
+│   ├── 06_distribuicao_giro_produtos.png
+│   └── 07_nota_media_prazo_entrega.png
 └── Projeto/
     ├── 06_analise_exploratoria_python.ipynb
     ├── criacao_base_dashboard.ipynb
